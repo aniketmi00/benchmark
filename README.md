@@ -1,4 +1,4 @@
-# llm-inference-profiler
+# benchmark
 
 
-im building a visual inference profiler.
+im benchmarking my experiments.
